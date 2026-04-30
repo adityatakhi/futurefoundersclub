@@ -1,17 +1,1 @@
 @import "tailwindcss";
-
-:root {
-  --bg-primary: #0B0F19;
-  --bg-secondary: #111827;
-  --card-bg: #1F2937;
-
-  --text-primary: #FFFFFF;
-  --text-secondary: #9CA3AF;
-
-  --accent-primary: #22C55E;
-  --accent-secondary: #3B82F6;
-  --accent-gold: #FACC15;
-
-  --border-color: #374151;
-  --shadow-color: rgba(0, 0, 0, 0.3);
-}
